@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <!--
+        Content Security Policy: Allow Cordova plugins, Google Fonts, cdnjs (ExtJS & FontAwesome) and Unsplash for placeholder images.
+        -->
+        <meta http-equiv="Content-Security-Policy" content="default-src 'self' data: https://ssl.gstatic.com 'unsafe-inline' 'unsafe-eval' https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://fonts.googleapis.com; font-src 'self' data: https://cdnjs.cloudflare.com https://fonts.gstatic.com; img-src 'self' data: content: https://images.unsplash.com https://cdnjs.cloudflare.com https://play-lh.googleusercontent.com; media-src *;">
+        <meta name="format-detection" content="telephone=no">
+        <meta name="msapplication-tap-highlight" content="no">
+        <meta name="viewport" content="initial-scale=1, width=device-width, viewport-fit=cover">
+        
+        <title>Mumbai Mafia: Underworld Chronicles</title>
+        
+        <!-- Google Fonts: Cinzel (Mafia Serif) & Space Grotesk (Modern Tech UI) -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+        
+        <!-- Ext JS 6.0.0 Classic Stylesheets & Theme (Triton) -->
+        <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/extjs/6.0.0/classic/theme-triton/resources/theme-triton-all.css">
+        
+        <!-- FontAwesome and Custom Dark Underworld Theme -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+        <link rel="stylesheet" href="css/index.css">
+    </head>
+    <body>
+        <!-- Immersive Retro Scanlines overlay -->
+        <div class="scanlines"></div>
+        
+        <!-- Cordova integration -->
+        <script src="cordova.js"></script>
+        
+        <!-- Ext JS Core Framework & Theme Scripts -->
+        <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/extjs/6.0.0/ext-all.js"></script>
+        <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/extjs/6.0.0/classic/theme-triton/theme-triton.js"></script>
+        
+        <!-- Core Game Logic -->
+        <script src="js/app.js"></script>
+    </body>
+</html>

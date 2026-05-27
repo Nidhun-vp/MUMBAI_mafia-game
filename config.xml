@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<widget id="com.dn.games.mumbaimafia" version="1.0.0" xmlns="http://www.w3.org/ns/widgets" xmlns:cdv="http://cordova.apache.org/ns/1.0">
+    <name>Mumbai Mafia</name>
+    <description>
+        An immersive underworld RPG game inspired by Mumbai Mafia, built using Apache Cordova and Sencha Ext JS.
+    </description>
+    <author email="nidhun@underworld.com" href="https://github.com/nidhun">
+        Nidhun
+    </author>
+    
+    <content src="index.html" />
+    
+    <!-- Cordova Access Rules to allow loading external CDN libraries and images -->
+    <access origin="*" />
+    <allow-intent href="http://*/*" />
+    <allow-intent href="https://*/*" />
+    
+    <!-- Explicitly allow CDN navigation on platforms like Android -->
+    <allow-navigation href="https://cdnjs.cloudflare.com/*" />
+    <allow-navigation href="https://fonts.googleapis.com/*" />
+    <allow-navigation href="https://fonts.gstatic.com/*" />
+    <allow-navigation href="https://images.unsplash.com/*" />
+    
+    <!-- Platform-specific preferences -->
+    <preference name="KeepRunning" value="true" />
+    <preference name="ShowSplashScreen" value="true" />
+    <preference name="SplashScreenDelay" value="3000" />
+    <preference name="Orientation" value="portrait" />
+</widget>
